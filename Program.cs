@@ -1,6 +1,6 @@
 ﻿using System.Text;
 
-//1
+//патерн 1
 /*
 public class DatabaseConnection
 {
@@ -42,7 +42,7 @@ class Program
     }
 }
 
-//2
+//патерн 2
 public class FacebookAPI
 {
     public string GetFacebookPosts()
@@ -118,7 +118,7 @@ class Program
     }
 }
 */
-//3
+//патерн 3
 
 public interface IObserver
 {
